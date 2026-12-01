@@ -129,7 +129,7 @@ function escapeHtml(str) {
 
 function emailShell(inner) {
   return `<!doctype html><html><body style="margin:0;padding:0;background:#f4f4f2">
-  <div style="display:none;max-height:0;overflow:hidden;opacity:0">Alwahaa Documents Clearing</div>
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0">Al Wahaa Documents Clearing LLC</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f2;padding:28px 12px;font-family:'Segoe UI',Arial,Helvetica,sans-serif">
     <tr><td align="center">
       <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border:1px solid #ececec;border-radius:16px;overflow:hidden">
@@ -143,7 +143,7 @@ function emailShell(inner) {
       </table>
       <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%">
         <tr><td style="padding:18px 30px;text-align:center;color:#9ca3af;font-size:11px;line-height:1.7">
-          Alwahaa Documents Clearing · Port Saeed, Deira, Dubai, UAE<br>
+          Al Wahaa Documents Clearing LLC · Port Saeed, Deira, Dubai, UAE<br>
           +971 4 255 2895 · <a href="mailto:info@alwahaagroup.com" style="color:#9ca3af">info@alwahaagroup.com</a> · <a href="${BRAND.site}" style="color:${BRAND.gold};text-decoration:none">www.alwahaagroup.com</a>
         </td></tr>
       </table>
@@ -188,7 +188,7 @@ function autoReplyHtml({ name, message }) {
     <tr><td style="padding:30px">
       <h1 style="margin:0 0 6px;font-size:21px;color:${BRAND.ink}">Thank you for your enquiry</h1>
       <p style="margin:0 0 18px;color:#374151;font-size:15px;line-height:1.6">Dear ${escapeHtml(name)},</p>
-      <p style="margin:0 0 18px;color:#374151;font-size:15px;line-height:1.6">Thank you for contacting <strong>Alwahaa Documents Clearing</strong>. Your message has been received and our team will get back to you shortly — usually within one business day.</p>
+      <p style="margin:0 0 18px;color:#374151;font-size:15px;line-height:1.6">Thank you for contacting <strong>Al Wahaa Documents Clearing LLC</strong>. Your message has been received and our team will get back to you shortly — usually within one business day.</p>
       <div style="margin:0 0 22px">
         <div style="color:#6b7280;font-size:13px;margin-bottom:8px">Your message</div>
         <div style="background:#f7f7f5;border-left:3px solid ${BRAND.gold};padding:14px 16px;border-radius:8px;color:#111827;font-size:14px;line-height:1.6;white-space:pre-wrap">${escapeHtml(message)}</div>
@@ -204,7 +204,7 @@ function autoReplyHtml({ name, message }) {
       <div style="margin-top:26px">
         <a href="${BRAND.site}" style="background:${BRAND.ink};color:#ffffff;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:14px;font-weight:700;display:inline-block">Visit our website</a>
       </div>
-      <p style="margin:24px 0 0;color:#6b7280;font-size:14px;line-height:1.6">Warm regards,<br><strong style="color:${BRAND.ink}">Alwahaa Documents Clearing</strong></p>
+      <p style="margin:24px 0 0;color:#6b7280;font-size:14px;line-height:1.6">Warm regards,<br><strong style="color:${BRAND.ink}">Al Wahaa Documents Clearing LLC</strong></p>
     </td></tr>`);
 }
 
@@ -275,22 +275,22 @@ async function sendMail({ name, email, phone, message, ip, ua }) {
   try {
     await command(secureSocket, "RSET", 250);
     await sendMessage(secureSocket, {
-      fromName: "Alwahaa Documents Clearing",
+      fromName: "Al Wahaa Documents Clearing LLC",
       fromEmail,
       to: safeEmail,
-      replyTo: `Alwahaa Documents Clearing <${toEmail}>`,
-      subject: "We received your enquiry — Alwahaa Documents Clearing",
+      replyTo: `Al Wahaa Documents Clearing LLC <${toEmail}>`,
+      subject: "We received your enquiry — Al Wahaa Documents Clearing LLC",
       text: [
         `Dear ${safeName},`,
         "",
-        "Thank you for contacting Alwahaa Documents Clearing.",
+        "Thank you for contacting Al Wahaa Documents Clearing LLC.",
         "Your message has been received and our team will get back to you shortly.",
         "",
         "Your message:",
         message,
         "",
         "Warm regards,",
-        "Alwahaa Documents Clearing",
+        "Al Wahaa Documents Clearing LLC",
         "+971 4 255 2895 · info@alwahaagroup.com",
         "www.alwahaagroup.com",
       ].join("\r\n"),

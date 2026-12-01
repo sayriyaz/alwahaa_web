@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'v2'
 SITE = 'https://www.alwahaagroup.com'
 MODIFIED = '2026-10-30'
-BRAND = 'Alwahaa Documents Clearing LLC'
+BRAND = 'Al Wahaa Documents Clearing LLC'
 BUSINESS = SITE + '/#business'
 
 class Head(HTMLParser):
@@ -66,19 +66,19 @@ def schemas(text):
     return [json.loads(m[1]) for m in re.finditer(r'<script\b[^>]*type=[\"\']application/ld\+json[\"\'][^>]*>(.*?)</script>',text,re.S)]
 
 KEY_PAGES={
- '/':('Alwahaa Documents Clearing LLC | Business Setup Dubai','Business setup, visas, Emirates ID, attestation and corporate PRO services in Deira, Dubai. Alwahaa Documents Clearing LLC, serving the UAE since 1983.'),
- '/about':('About Alwahaa Documents Clearing LLC | Dubai Since 1983','Meet the Alwahaa Documents Clearing LLC team in Deira, Dubai. Four decades of experience in company formation, visa support, attestation and PRO services.'),
- '/contact':('Contact Alwahaa Documents Clearing LLC | Deira, Dubai','Contact Alwahaa Documents Clearing LLC in Port Saeed, Deira, Dubai for business setup, visa, attestation and PRO support. Call +971 4 255 2895.'),
- '/resources':('UAE Government Services Guides | Alwahaa Dubai','Independent guides to ICP, GDRFA, MOHRE, DET and MOFA services, with official links and document support from Alwahaa Documents Clearing LLC in Dubai.'),
- '/resources/det':('Dubai Trade Licence & DET Guide | Alwahaa','Understand Dubai trade licence applications, renewals and DET services. Independent guidance and licensing support from Alwahaa Documents Clearing LLC.'),
+ '/':('Al Wahaa Documents Clearing LLC | Business Setup Dubai','Business setup, visas, Emirates ID, attestation and corporate PRO services in Deira, Dubai. Al Wahaa Documents Clearing LLC, serving the UAE since 1983.'),
+ '/about':('About Al Wahaa Documents Clearing LLC | Dubai Since 1983','Meet the Al Wahaa Documents Clearing LLC team in Deira, Dubai. Four decades of experience in company formation, visa support, attestation and PRO services.'),
+ '/contact':('Contact Al Wahaa Documents Clearing LLC | Deira, Dubai','Contact Al Wahaa Documents Clearing LLC in Port Saeed, Deira, Dubai for business setup, visa, attestation and PRO support. Call +971 4 255 2895.'),
+ '/resources':('UAE Government Services Guides | Alwahaa Dubai','Independent guides to ICP, GDRFA, MOHRE, DET and MOFA services, with official links and document support from Al Wahaa Documents Clearing LLC in Dubai.'),
+ '/resources/det':('Dubai Trade Licence & DET Guide | Alwahaa','Understand Dubai trade licence applications, renewals and DET services. Independent guidance and licensing support from Al Wahaa Documents Clearing LLC.'),
  '/resources/gdrfa':('GDRFA Dubai Visa & Residency Guide | Alwahaa','Independent guide to GDRFA Dubai entry permits, residence visas and status changes, with application and document support from Alwahaa in Deira.'),
- '/resources/icp':('ICP Emirates ID & Residency Guide | Alwahaa Dubai','Independent guide to ICP Emirates ID and UAE residency services, official links and application paperwork support from Alwahaa Documents Clearing LLC.'),
- '/resources/mohre':('MOHRE Work Permits & WPS Guide | Alwahaa Dubai','Independent guide to MOHRE labour contracts, work permits, Tasheel and WPS. Get employee paperwork support from Alwahaa Documents Clearing LLC in Dubai.'),
- '/resources/mofa':('MOFA Document Attestation UAE Guide | Alwahaa','Understand UAE MOFA certificate attestation and embassy coordination. Independent guidance and document support from Alwahaa Documents Clearing LLC.'),
+ '/resources/icp':('ICP Emirates ID & Residency Guide | Alwahaa Dubai','Independent guide to ICP Emirates ID and UAE residency services, official links and application paperwork support from Al Wahaa Documents Clearing LLC.'),
+ '/resources/mohre':('MOHRE Work Permits & WPS Guide | Alwahaa Dubai','Independent guide to MOHRE labour contracts, work permits, Tasheel and WPS. Get employee paperwork support from Al Wahaa Documents Clearing LLC in Dubai.'),
+ '/resources/mofa':('MOFA Document Attestation UAE Guide | Alwahaa','Understand UAE MOFA certificate attestation and embassy coordination. Independent guidance and document support from Al Wahaa Documents Clearing LLC.'),
 }
 IMAGES={
  '/':('dubai-hero-daylight.webp','Dubai skyline illustration for Alwahaa business setup and document clearing services'),
- '/about':('about-creek-heritage.webp','Dubai-inspired Creek and heritage scene for Alwahaa Documents Clearing LLC'),
+ '/about':('about-creek-heritage.webp','Dubai-inspired Creek and heritage scene for Al Wahaa Documents Clearing LLC'),
  '/ar':('dubai-hero-daylight.webp','مشهد دبي لخدمات تأسيس الشركات وتخليص المعاملات من الواحة'),
  '/ar/about':('about-creek-heritage.webp','مشهد تراثي مستوحى من خور دبي لشركة الواحة لتخليص المعاملات'),
  '/contact':('services/individual/corporate-pro-abdullah.webp','Alwahaa corporate PRO consultation and document support in Dubai'),
@@ -150,7 +150,7 @@ def update():
             for node in nodes:
                 if node.get('@type')=='WebPage' and node.get('@id')==SITE+'/#webpage':node.update(name=title,description=desc)
                 if node.get('@id')==BUSINESS:
-                    node['alternateName']=['Alwahaa Documents Clearing','Al Wahaa Documents Clearing LLC','الواحة لتخليص المعاملات ش.ذ.م.م']
+                    node['alternateName']=['Alwahaa Documents Clearing LLC','Alwahaa Documents Clearing','الواحة لتخليص المعاملات ش.ذ.م.م']
                     node['image']=SITE+'/assets/img/lockup.png'
                     if isinstance(node.get('address'),dict):
                         node['address'].pop('postalCode',None);node['address']['postOfficeBoxNumber']='91270';node['address']['addressRegion']='Dubai'

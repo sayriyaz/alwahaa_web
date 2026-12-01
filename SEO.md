@@ -5,7 +5,7 @@ Canonical website: https://www.alwahaagroup.com/
 ## Search topics
 
 - Home and visible service catalogue: document clearing Dubai, business setup Dubai, company formation, Deira PRO services, trade licence renewal, UAE visas, Emirates ID, certificate attestation, legal translation, WPS, VAT and banking support.
-- About: Alwahaa Documents Clearing LLC, Dubai since 1983, leadership and named employee profiles.
+- About: Al Wahaa Documents Clearing LLC, Dubai since 1983, leadership and named employee profiles.
 - Contact: Port Saeed, Deira, Dubai; office +971 4 255 2895; info@alwahaagroup.com; map and WhatsApp enquiries.
 - Individual resources and newsroom guides retain topic-specific titles, descriptions and canonical URLs. Government guides identify Alwahaa as an independent private service provider.
 
